@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-heading: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-serif: "Lora", Georgia, serif;
+
+  --color-brand-navy: #062755;
+  --color-brand-navy-light: #2F496E;
+  --color-brand-steel: #5E708C;
+  --color-brand-gold: #C38C31;
+  --color-brand-gold-hover: #CDA45D;
+  --color-brand-gold-tint: #E1CCA4;
+  --color-brand-canvas: #FDFDFD;
+  --color-brand-mist: #F4F6F9;
+  --color-brand-wheat: #F8F5EE;
+  --color-brand-ink: #1A2433;
+  --color-brand-leaf: #2E5A36;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-brand-ink);
+    background-color: var(--color-brand-canvas);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-brand-navy);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
